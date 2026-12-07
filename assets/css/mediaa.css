@@ -1,0 +1,2118 @@
+/* =====================================================
+   XPLORA - RESPONSIVE MEDIA QUERIES
+===================================================== */
+
+/* ================= LARGE LAPTOP ================= */
+
+@media (max-width: 1200px) {
+
+    .navbar {
+        padding: 0 25px;
+    }
+
+    .hero-section {
+        margin-left: 25px;
+        margin-right: 25px;
+        padding: 65px 35px;
+    }
+
+    .planet {
+        width: 210px;
+        height: 210px;
+        font-size: 115px;
+    }
+
+    .orbit-one {
+        width: 340px;
+    }
+
+    .orbit-two {
+        width: 390px;
+    }
+
+    .continent-section,
+    .why-section {
+        padding-left: 30px;
+        padding-right: 30px;
+    }
+
+    .cta-section {
+        margin-left: 25px;
+        margin-right: 25px;
+    }
+
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 992px) {
+
+    .navbar {
+        min-height: 75px;
+    }
+
+    .logo {
+        font-size: 25px;
+    }
+
+    .logo-icon {
+        width: 37px;
+        height: 37px;
+    }
+
+    .nav-links {
+        gap: 22px;
+    }
+
+    .hero-section {
+        min-height: 550px;
+        grid-template-columns: 1fr 0.85fr;
+        gap: 15px;
+        padding: 55px 30px;
+    }
+
+    .hero-content h1 {
+        font-size: 47px;
+    }
+
+    .hero-content>p {
+        font-size: 14px;
+    }
+
+    .hero-info {
+        gap: 25px;
+        margin-top: 40px;
+    }
+
+    .hero-visual {
+        min-height: 350px;
+    }
+
+    .planet {
+        width: 175px;
+        height: 175px;
+        font-size: 95px;
+    }
+
+    .orbit-one {
+        width: 285px;
+        height: 120px;
+    }
+
+    .orbit-two {
+        width: 340px;
+        height: 160px;
+    }
+
+    .continent-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-grid {
+        gap: 18px;
+    }
+
+    .why-card {
+        padding: 28px 22px;
+    }
+
+    .why-card h3 {
+        font-size: 18px;
+    }
+
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+}
+
+/* ================= MOBILE NAVIGATION ================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        min-height: 70px;
+        padding: 0 20px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .logo-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .nav-actions {
+        gap: 10px;
+    }
+
+    .theme-btn {
+        width: 39px;
+        height: 39px;
+    }
+
+    .menu-btn {
+        display: flex;
+        width: 39px;
+        height: 39px;
+    }
+
+    .nav-links {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        padding: 25px 20px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 23px;
+        background: var(--surface);
+        border-top: 1px solid var(--border);
+        box-shadow: var(--shadow);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-link {
+        padding: 5px 0;
+    }
+
+    .nav-link::after {
+        bottom: -3px;
+    }
+
+    .login-btn {
+        text-align: center;
+    }
+
+    /* HERO */
+
+    .hero-section {
+        margin: 18px 15px 0;
+        padding: 55px 25px 35px;
+        grid-template-columns: 1fr;
+        text-align: center;
+        border-radius: 27px;
+    }
+
+    .hero-content {
+        order: 1;
+    }
+
+    .hero-visual {
+        order: 2;
+        min-height: 310px;
+        margin-top: 5px;
+    }
+
+    .hero-content h1 {
+        font-size: clamp(36px, 8vw, 49px);
+        letter-spacing: -1.5px;
+    }
+
+    .hero-content>p {
+        margin: 18px auto 0;
+        max-width: 520px;
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-info {
+        justify-content: center;
+        gap: 35px;
+        margin-top: 35px;
+    }
+
+    .hero-info strong {
+        font-size: 25px;
+    }
+
+    .planet {
+        width: 170px;
+        height: 170px;
+        font-size: 95px;
+    }
+
+    .orbit-one {
+        width: 280px;
+    }
+
+    .orbit-two {
+        width: 340px;
+    }
+
+    .planet-label {
+        bottom: 12px;
+    }
+
+    /* SECTIONS */
+
+    .continent-section,
+    .why-section {
+        padding: 75px 20px;
+    }
+
+    .stats-section {
+        padding: 75px 20px;
+    }
+
+    .section-heading {
+        margin-bottom: 38px;
+    }
+
+    .section-heading h2 {
+        font-size: 32px;
+    }
+
+    .section-heading>p {
+        font-size: 13px;
+    }
+
+    .continent-card {
+        min-height: 195px;
+        padding: 24px;
+    }
+
+    .why-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .why-card {
+        padding: 28px;
+    }
+
+    /* CTA */
+
+    .cta-section {
+        margin: 0 15px 75px;
+        min-height: 360px;
+        padding: 55px 22px;
+        border-radius: 27px;
+    }
+
+    .cta-content h2 {
+        font-size: 39px;
+    }
+
+    .cta-decoration {
+        right: 20px;
+        top: 15px;
+        font-size: 48px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 55px 25px 22px;
+    }
+
+    .footer-content {
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        margin-top: 40px;
+    }
+
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 22px;
+        gap: 7px;
+    }
+
+    .logo-icon {
+        width: 31px;
+        height: 31px;
+    }
+
+    .hero-section {
+        padding: 45px 18px 25px;
+        margin-left: 10px;
+        margin-right: 10px;
+    }
+
+    .hero-tag {
+        font-size: 9px;
+        letter-spacing: 1px;
+        padding: 9px 12px;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content>p {
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        width: 100%;
+        padding: 14px 15px;
+    }
+
+    .hero-info {
+        gap: 20px;
+        margin-top: 30px;
+    }
+
+    .hero-info strong {
+        font-size: 23px;
+    }
+
+    .hero-info span {
+        font-size: 10px;
+    }
+
+    .hero-visual {
+        min-height: 270px;
+    }
+
+    .planet {
+        width: 145px;
+        height: 145px;
+        font-size: 80px;
+    }
+
+    .orbit-one {
+        width: 235px;
+        height: 100px;
+    }
+
+    .orbit-two {
+        width: 285px;
+        height: 130px;
+    }
+
+    .star-one {
+        right: 20px;
+        top: 30px;
+    }
+
+    .star-two {
+        left: 20px;
+        bottom: 65px;
+    }
+
+    .star-three {
+        left: 25px;
+        top: 60px;
+    }
+
+    .planet-label {
+        bottom: 0;
+        font-size: 8px;
+    }
+
+    /* CONTINENTS */
+
+    .continent-section,
+    .why-section {
+        padding: 65px 15px;
+    }
+
+    .continent-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .continent-card {
+        min-height: 175px;
+        padding: 22px;
+    }
+
+    .continent-card h3 {
+        font-size: 20px;
+        margin-top: 16px;
+    }
+
+    /* STATS */
+
+    .stats-section {
+        padding: 65px 15px;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .stat-card {
+        padding: 23px 10px;
+        border-radius: 17px;
+    }
+
+    .stat-icon {
+        width: 48px;
+        height: 48px;
+        font-size: 24px;
+        border-radius: 14px;
+    }
+
+    .stat-card h3 {
+        font-size: 25px;
+    }
+
+    .stat-card p {
+        font-size: 11px;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .section-heading>p {
+        font-size: 12px;
+    }
+
+    /* WHY */
+
+    .why-card {
+        padding: 25px 22px;
+    }
+
+    .why-card h3 {
+        font-size: 18px;
+    }
+
+    .why-card p {
+        font-size: 13px;
+    }
+
+    /* CTA */
+
+    .cta-section {
+        margin: 0 10px 60px;
+        min-height: 330px;
+        padding: 45px 17px;
+    }
+
+    .cta-content>span {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .cta-content h2 {
+        font-size: 34px;
+    }
+
+    .cta-content p {
+        font-size: 12px;
+    }
+
+    .cta-btn {
+        padding: 13px 23px;
+        font-size: 13px;
+    }
+
+    /* FOOTER */
+
+    .footer {
+        padding: 45px 20px 20px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 30px 20px;
+    }
+
+    .footer-about {
+        grid-column: 1 / -1;
+    }
+
+    .footer-about p,
+    .footer-links p {
+        font-size: 12px;
+    }
+
+    .footer-links h3 {
+        font-size: 14px;
+    }
+
+    .footer-links a {
+        font-size: 12px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+        margin-top: 35px;
+    }
+
+    .footer-bottom p,
+    .footer-bottom a {
+        font-size: 11px;
+    }
+
+}
+
+/* ================= EXTRA SMALL DEVICES ================= */
+
+@media (max-width: 350px) {
+
+    .hero-content h1 {
+        font-size: 31px;
+    }
+
+    .hero-info {
+        gap: 13px;
+    }
+
+    .hero-info strong {
+        font-size: 20px;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-about {
+        grid-column: auto;
+    }
+
+}
+
+
+
+
+
+
+/* ==============================================================================================
+                                   XPLORA - EXPLORE PAGE
+                                  RESPONSIVE MEDIA QUERIES
+============================================================================================== */
+
+
+
+
+
+
+
+
+
+
+
+/* ================= LAPTOP ================= */
+
+@media (max-width: 1200px) {
+
+    .container {
+        width: calc(100% - 50px);
+    }
+
+    .explore-hero {
+        width: calc(100% - 40px);
+    }
+
+    .explore-filter {
+        padding: 22px;
+    }
+
+    .explore-continent-grid,
+    .country-grid {
+        gap: 18px;
+    }
+
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 992px) {
+
+    .explore-hero {
+        min-height: 420px;
+        padding: 65px 30px;
+    }
+
+    .explore-hero-content h1 {
+        font-size: 49px;
+    }
+
+    .explore-filter {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .filter-controls {
+        width: 100%;
+    }
+
+    .filter-controls select {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .explore-continent-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .country-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .state-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* ================= SMALL TABLET ================= */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: calc(100% - 40px);
+    }
+
+    /* HERO */
+
+    .explore-hero {
+        min-height: 400px;
+        margin-top: 20px;
+        margin-bottom: 55px;
+        width: calc(100% - 30px);
+        padding: 60px 25px;
+        border-radius: 27px;
+    }
+
+    .explore-hero-content h1 {
+        font-size: clamp(36px, 7vw, 47px);
+        letter-spacing: -1.5px;
+    }
+
+    .explore-hero-content>p {
+        font-size: 13px;
+    }
+
+    .main-search {
+        min-height: 59px;
+        margin-top: 25px;
+    }
+
+    .main-search input {
+        font-size: 12px;
+    }
+
+    .main-search button {
+        padding: 0 20px;
+    }
+
+    .hero-search-hint {
+        font-size: 11px;
+    }
+
+    .orbit-one {
+        right: -190px;
+    }
+
+    .orbit-two {
+        left: -190px;
+    }
+
+    /* FILTER */
+
+    .explore-filter {
+        margin-bottom: 60px;
+        padding: 22px;
+        border-radius: 18px;
+    }
+
+    .filter-controls {
+        flex-wrap: wrap;
+    }
+
+    .filter-controls select {
+        min-width: calc(50% - 10px);
+    }
+
+    .reset-btn {
+        flex: 1;
+    }
+
+    /* SECTION */
+
+    .explore-section {
+        padding-bottom: 65px;
+    }
+
+    .explore-section-heading {
+        align-items: flex-start;
+        margin-bottom: 27px;
+    }
+
+    .explore-section-heading h2 {
+        font-size: 32px;
+    }
+
+    .explore-section-heading p {
+        font-size: 12px;
+    }
+
+    .section-toolbar {
+        align-items: flex-start;
+    }
+
+    .section-search {
+        height: 46px;
+    }
+
+    .result-count {
+        padding: 10px 13px;
+        font-size: 10px;
+    }
+
+    .explore-continent-grid {
+        gap: 15px;
+    }
+
+    .explore-continent-card {
+        min-height: 120px;
+        padding: 17px;
+        gap: 12px;
+    }
+
+    .continent-emoji {
+        width: 53px;
+        height: 53px;
+        font-size: 28px;
+    }
+
+    .continent-card-info strong {
+        font-size: 16px;
+    }
+
+    .continent-card-info small {
+        font-size: 10px;
+    }
+
+    .card-arrow {
+        width: 28px;
+        height: 28px;
+    }
+
+    /* COUNTRY AND STATE */
+
+    .country-grid {
+        gap: 16px;
+    }
+
+    .country-card img {
+        height: 150px;
+    }
+
+    .state-grid {
+        gap: 13px;
+    }
+
+    .state-card {
+        padding: 16px;
+    }
+
+    /* STATE DETAILS */
+
+    .state-detail-panel {
+        padding: 24px;
+    }
+
+    /* MODAL */
+
+    .detail-overlay {
+        padding: 18px;
+    }
+
+    .country-modal {
+        max-height: 92vh;
+    }
+
+    .modal-cover {
+        height: 185px;
+    }
+
+    .modal-content {
+        padding: 24px;
+    }
+
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 576px) {
+
+    .container {
+        width: calc(100% - 30px);
+    }
+
+    /* HERO */
+
+    .explore-hero {
+        min-height: auto;
+        margin: 15px auto 45px;
+        width: calc(100% - 20px);
+        padding: 52px 17px;
+        border-radius: 23px;
+    }
+
+    .explore-hero-content .section-tag {
+        font-size: 9px;
+        padding: 8px 12px;
+    }
+
+    .explore-hero-content h1 {
+        margin-top: 20px;
+        font-size: 36px;
+        line-height: 1.2;
+    }
+
+    .explore-hero-content>p {
+        margin-top: 15px;
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .main-search {
+        min-height: 55px;
+        padding: 5px 6px 5px 13px;
+        gap: 8px;
+        border-radius: 13px;
+    }
+
+    .search-icon {
+        font-size: 25px;
+    }
+
+    .main-search input {
+        height: 43px;
+        font-size: 11px;
+    }
+
+    .main-search button {
+        min-height: 42px;
+        padding: 0 13px;
+        border-radius: 10px;
+        font-size: 11px;
+    }
+
+    .hero-search-hint {
+        font-size: 10px;
+        line-height: 1.7;
+    }
+
+    /* FILTER */
+
+    .explore-filter {
+        margin-bottom: 50px;
+        padding: 18px;
+        gap: 17px;
+    }
+
+    .filter-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 23px;
+    }
+
+    .filter-heading h3 {
+        font-size: 15px;
+    }
+
+    .filter-heading p {
+        font-size: 11px;
+    }
+
+    .filter-controls {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .filter-controls select {
+        width: 100%;
+        min-width: 0;
+        height: 43px;
+        padding-left: 10px;
+        padding-right: 5px;
+        font-size: 10px;
+    }
+
+    .reset-btn {
+        grid-column: 1 / -1;
+        width: 100%;
+        height: 42px;
+    }
+
+    /* SECTION HEADING */
+
+    .explore-section {
+        padding-bottom: 55px;
+    }
+
+    .explore-section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 17px;
+    }
+
+    .explore-section-heading h2 {
+        font-size: 29px;
+    }
+
+    .explore-section-heading p {
+        font-size: 11px;
+    }
+
+    .result-count {
+        padding: 8px 13px;
+    }
+
+    .back-btn {
+        padding: 10px 15px;
+        font-size: 11px;
+    }
+
+    /* CONTINENTS */
+
+    .explore-continent-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .explore-continent-card {
+        min-height: 105px;
+        padding: 17px;
+        border-radius: 16px;
+    }
+
+    .continent-emoji {
+        width: 51px;
+        height: 51px;
+        border-radius: 14px;
+        font-size: 27px;
+    }
+
+    .continent-card-info strong {
+        font-size: 16px;
+    }
+
+    .continent-card-info small {
+        font-size: 11px;
+    }
+
+    /* SEARCH TOOLBAR */
+
+    .section-toolbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .section-search {
+        width: 100%;
+    }
+
+    .section-toolbar .result-count {
+        align-self: flex-start;
+    }
+
+    /* COUNTRY CARDS */
+
+    .country-grid {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .country-card {
+        border-radius: 18px;
+    }
+
+    .country-card img {
+        height: 190px;
+    }
+
+    .country-card h3 {
+        font-size: 17px;
+    }
+
+    /* STATES */
+
+    .state-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .state-card {
+        min-height: 80px;
+        padding: 15px;
+    }
+
+    .state-card h3,
+    .state-card strong {
+        font-size: 14px;
+    }
+
+    /* STATE DETAIL */
+
+    .state-detail-panel {
+        margin-top: 25px;
+        padding: 20px;
+        border-radius: 18px;
+    }
+
+    .state-detail-heading h3 {
+        font-size: 22px;
+    }
+
+    .state-detail-panel>h4 {
+        font-size: 14px;
+    }
+
+    .city-list {
+        gap: 9px;
+    }
+
+    .city-list>* {
+        padding: 9px 13px;
+        font-size: 11px;
+    }
+
+    /* MODAL */
+
+    .detail-overlay {
+        padding: 10px;
+    }
+
+    .country-modal {
+        max-height: 94vh;
+        border-radius: 20px;
+    }
+
+    .modal-cover {
+        height: 155px;
+    }
+
+    .modal-cover img {
+        width: 120px;
+        height: 82px;
+        border-width: 4px;
+    }
+
+    .modal-close {
+        top: 10px;
+        right: 10px;
+        width: 35px;
+        height: 35px;
+        font-size: 22px;
+    }
+
+    .modal-content {
+        padding: 20px 16px;
+    }
+
+    .modal-country-heading {
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .modal-country-heading h2 {
+        font-size: 25px;
+    }
+
+    .modal-country-heading .section-tag {
+        font-size: 8px;
+        padding: 7px 10px;
+    }
+
+    .modal-country-heading p {
+        font-size: 11px;
+    }
+
+    .modal-fav-btn {
+        width: 42px;
+        height: 42px;
+        font-size: 24px;
+    }
+
+    .modal-info-grid {
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .modal-info-card {
+        padding: 13px 9px;
+        gap: 6px;
+        border-radius: 12px;
+    }
+
+    .modal-info-card>span {
+        font-size: 20px;
+    }
+
+    .modal-info-card small {
+        font-size: 9px;
+    }
+
+    .modal-info-card strong {
+        font-size: 11px;
+    }
+
+    .modal-extra-info {
+        gap: 12px;
+        padding: 15px;
+        border-radius: 14px;
+    }
+
+    .modal-extra-info h4 {
+        font-size: 11px;
+    }
+
+    .modal-extra-info p {
+        font-size: 10px;
+    }
+
+    .map-link,
+    .modal-states-btn {
+        min-height: 44px;
+        font-size: 11px;
+    }
+
+    /* TOAST */
+
+    .xplora-toast {
+        bottom: 18px;
+        width: max-content;
+        max-width: calc(100% - 30px);
+        font-size: 11px;
+    }
+
+}
+
+/* ================= EXTRA SMALL MOBILE ================= */
+
+@media (max-width: 360px) {
+
+    .explore-hero-content h1 {
+        font-size: 31px;
+    }
+
+    .main-search {
+        padding-left: 9px;
+        gap: 5px;
+    }
+
+    .main-search input {
+        font-size: 10px;
+    }
+
+    .main-search button {
+        padding: 0 9px;
+        font-size: 10px;
+    }
+
+    .filter-controls select {
+        font-size: 9px;
+    }
+
+    .explore-section-heading h2 {
+        font-size: 26px;
+    }
+
+    .modal-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-info-card {
+        display: grid;
+        grid-template-columns: 30px 1fr;
+        align-items: center;
+    }
+
+    .modal-info-card strong {
+        grid-column: 2;
+    }
+
+    .modal-info-card small {
+        grid-column: 2;
+    }
+
+    .modal-extra-info {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===============================================================================================
+                                              XPLORA - FAVORITES PAGE
+                                              RESPONSIVE MEDIA QUERIES
+=============================================================================================== */
+
+
+
+
+
+
+
+
+
+/* ================= LAPTOP ================= */
+
+@media (max-width: 1200px) {
+
+    .fav-hero {
+        width: calc(100% - 40px);
+        padding: 60px 50px;
+    }
+
+    .fav-section {
+        width: calc(100% - 50px);
+    }
+
+    .favorites-grid {
+        gap: 18px;
+    }
+
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 992px) {
+
+    .fav-hero {
+        min-height: 400px;
+        padding: 55px 40px;
+        grid-template-columns: 1fr 0.8fr;
+        gap: 20px;
+    }
+
+    .fav-hero-content h1 {
+        font-size: 43px;
+    }
+
+    .globe {
+        width: 155px;
+        height: 155px;
+        font-size: 85px;
+    }
+
+    .orbit-one {
+        width: 260px;
+        height: 100px;
+    }
+
+    .orbit-two {
+        width: 240px;
+        height: 210px;
+    }
+
+    .favorites-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* ================= SMALL TABLET ================= */
+
+@media (max-width: 768px) {
+
+    .fav-section {
+        width: calc(100% - 40px);
+        padding-bottom: 65px;
+    }
+
+    /* HERO */
+
+    .fav-hero {
+        min-height: auto;
+        margin: 20px auto 65px;
+        width: calc(100% - 30px);
+        padding: 50px 30px;
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 15px;
+        border-radius: 27px;
+    }
+
+    .fav-hero-content h1 {
+        font-size: 43px;
+        letter-spacing: -1.5px;
+    }
+
+    .fav-hero-content>p {
+        margin-left: auto;
+        margin-right: auto;
+        font-size: 13px;
+    }
+
+    .fav-hero-content .explore-btn {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .fav-hero-art {
+        min-height: 245px;
+    }
+
+    .globe {
+        width: 145px;
+        height: 145px;
+        font-size: 80px;
+    }
+
+    .orbit-one {
+        width: 260px;
+        height: 100px;
+    }
+
+    .orbit-two {
+        width: 230px;
+        height: 200px;
+    }
+
+    /* FAVORITES HEADING */
+
+    .fav-section-heading {
+        align-items: center;
+        gap: 15px;
+    }
+
+    .fav-section-heading h2 {
+        font-size: 31px;
+    }
+
+    .fav-section-heading p {
+        font-size: 12px;
+    }
+
+    .fav-count-box {
+        min-width: 100px;
+        padding: 13px 15px;
+    }
+
+    /* TOOLBAR */
+
+    .fav-toolbar {
+        padding: 14px;
+    }
+
+    .fav-search {
+        height: 45px;
+    }
+
+    .clear-favorites-btn {
+        min-height: 42px;
+        padding: 0 15px;
+    }
+
+    /* CARDS */
+
+    .favorites-grid {
+        gap: 16px;
+    }
+
+    .favorite-card img {
+        height: 160px;
+    }
+
+    /* MODAL */
+
+    .detail-overlay {
+        padding: 18px;
+    }
+
+    .country-modal {
+        max-height: 92vh;
+    }
+
+    .modal-content {
+        padding: 24px;
+    }
+
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 576px) {
+
+    .fav-section {
+        width: calc(100% - 30px);
+        padding-bottom: 50px;
+    }
+
+    /* HERO */
+
+    .fav-hero {
+        width: calc(100% - 20px);
+        margin: 15px auto 50px;
+        padding: 42px 18px 25px;
+        border-radius: 22px;
+    }
+
+    .fav-tag {
+        padding: 8px 12px;
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .fav-hero-content h1 {
+        margin-top: 19px;
+        font-size: 35px;
+        line-height: 1.22;
+    }
+
+    .fav-hero-content>p {
+        margin-top: 15px;
+        font-size: 12px;
+        line-height: 1.8;
+    }
+
+    .explore-btn {
+        min-height: 45px;
+        padding: 0 18px;
+        margin-top: 22px;
+        font-size: 11px;
+    }
+
+    .fav-hero-art {
+        min-height: 210px;
+    }
+
+    .globe {
+        width: 125px;
+        height: 125px;
+        font-size: 69px;
+    }
+
+    .orbit-one {
+        width: 220px;
+        height: 85px;
+    }
+
+    .orbit-two {
+        width: 200px;
+        height: 175px;
+    }
+
+    .star-one {
+        top: 30px;
+        right: 14%;
+        font-size: 23px;
+    }
+
+    .star-two {
+        left: 13%;
+        bottom: 35px;
+        font-size: 28px;
+    }
+
+    .star-three {
+        top: 45px;
+        left: 18%;
+        font-size: 15px;
+    }
+
+    /* SECTION HEADING */
+
+    .fav-section-heading {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .fav-section-heading h2 {
+        margin-top: 12px;
+        font-size: 26px;
+    }
+
+    .fav-section-heading p {
+        font-size: 11px;
+        line-height: 1.7;
+    }
+
+    .fav-count-box {
+        min-width: 78px;
+        padding: 11px 9px;
+        border-radius: 13px;
+    }
+
+    .fav-count-box span {
+        font-size: 24px;
+    }
+
+    .fav-count-box small {
+        font-size: 9px;
+        text-align: center;
+    }
+
+    /* TOOLBAR */
+
+    .fav-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        padding: 13px;
+        border-radius: 15px;
+    }
+
+    .fav-search {
+        width: 100%;
+        height: 45px;
+        padding: 0 12px;
+    }
+
+    .fav-search span {
+        font-size: 23px;
+    }
+
+    .fav-search input {
+        font-size: 11px;
+    }
+
+    .clear-favorites-btn {
+        width: 100%;
+        min-height: 42px;
+    }
+
+    /* FAVORITE CARDS */
+
+    .favorites-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .favorite-card {
+        border-radius: 18px;
+    }
+
+    .favorite-card img {
+        height: 190px;
+    }
+
+    .favorite-card h3 {
+        font-size: 17px;
+    }
+
+    /* EMPTY STATE */
+
+    .empty-favorites {
+        padding: 45px 18px;
+        border-radius: 20px;
+    }
+
+    .empty-icon {
+        width: 80px;
+        height: 80px;
+        border-radius: 24px;
+        font-size: 43px;
+    }
+
+    .empty-favorites h2 {
+        margin-top: 20px;
+        font-size: 21px;
+    }
+
+    .empty-favorites>p {
+        font-size: 11px;
+    }
+
+    /* MODAL */
+
+    .detail-overlay {
+        padding: 10px;
+    }
+
+    .country-modal {
+        max-height: 94vh;
+        border-radius: 20px;
+    }
+
+    .modal-close {
+        top: 10px;
+        right: 10px;
+        width: 35px;
+        height: 35px;
+        font-size: 22px;
+    }
+
+    .modal-content {
+        padding: 20px 16px;
+    }
+
+    .modal-country-heading {
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .modal-country-heading h2 {
+        font-size: 25px;
+    }
+
+    .modal-country-heading p {
+        font-size: 11px;
+    }
+
+    .modal-fav-btn {
+        width: 42px;
+        height: 42px;
+        font-size: 24px;
+    }
+
+    .modal-info-grid {
+        gap: 8px;
+        margin-bottom: 20px;
+    }
+
+    .modal-info-card {
+        padding: 13px 9px;
+        gap: 6px;
+        border-radius: 12px;
+    }
+
+    .modal-info-card>span {
+        font-size: 20px;
+    }
+
+    .modal-info-card small {
+        font-size: 9px;
+    }
+
+    .modal-info-card strong {
+        font-size: 11px;
+    }
+
+    .modal-extra-info {
+        gap: 12px;
+        padding: 15px;
+        border-radius: 14px;
+    }
+
+    .modal-extra-info h4 {
+        font-size: 11px;
+    }
+
+    .modal-extra-info p {
+        font-size: 10px;
+    }
+
+    .map-link,
+    .view-states-btn {
+        min-height: 44px;
+        font-size: 11px;
+    }
+
+    /* STATES */
+
+    .favorite-states-panel {
+        padding: 15px;
+    }
+
+    .states-heading h3,
+    .cities-heading h3 {
+        font-size: 14px;
+    }
+
+    .favorite-states-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .favorite-states-grid>* {
+        padding: 12px;
+        font-size: 11px;
+    }
+
+    .favorite-city-list {
+        gap: 8px;
+    }
+
+    .favorite-city-list>* {
+        padding: 9px 12px;
+        font-size: 10px;
+    }
+
+}
+
+/* ================= EXTRA SMALL MOBILE ================= */
+
+@media (max-width: 360px) {
+
+    .fav-hero-content h1 {
+        font-size: 30px;
+    }
+
+    .fav-section-heading h2 {
+        font-size: 23px;
+    }
+
+    .fav-count-box {
+        min-width: 70px;
+    }
+
+    .modal-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .modal-info-card {
+        display: grid;
+        grid-template-columns: 30px 1fr;
+        align-items: center;
+    }
+
+    .modal-info-card strong {
+        grid-column: 2;
+    }
+
+    .modal-info-card small {
+        grid-column: 2;
+    }
+
+    .modal-extra-info {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* ================= REDUCED MOTION ================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==================================================================================
+                       XPLORA LOGIN PAGE - RESPONSIVE CSS
+================================================================================== */
+
+
+
+
+
+
+
+
+
+
+
+
+/* Large tablets and small laptops */
+
+@media (max-width: 992px) {
+
+    .login-card {
+        max-width: 450px;
+        padding: 38px 38px;
+    }
+
+    .login-container::before {
+        width: 300px;
+        height: 300px;
+    }
+
+    .login-container::after {
+        width: 240px;
+        height: 240px;
+    }
+}
+
+/* Tablets */
+
+@media (max-width: 768px) {
+
+    .login-container {
+        padding: 35px 18px;
+    }
+
+    .login-card {
+        max-width: 430px;
+        padding: 35px 32px;
+        border-radius: 24px;
+    }
+
+    .card-icon {
+        width: 82px;
+        height: 82px;
+    }
+
+    .tagline {
+        font-size: 12px;
+        margin-bottom: 27px;
+    }
+
+    .input-group {
+        margin-bottom: 19px;
+    }
+}
+
+/* Mobile devices */
+
+@media (max-width: 576px) {
+
+    .login-container {
+        padding: 25px 15px;
+    }
+
+    .login-card {
+        max-width: 100%;
+        padding: 32px 24px;
+        border-radius: 22px;
+    }
+
+    .card-icon {
+        width: 76px;
+        height: 76px;
+        border-radius: 21px;
+    }
+
+    .card-icon img {
+        width: 70%;
+        height: 70%;
+    }
+
+    .tagline {
+        font-size: 12px;
+        margin-bottom: 25px;
+    }
+
+    .input-group {
+        margin-bottom: 18px;
+    }
+
+    .input-group label {
+        font-size: 12px;
+    }
+
+    .input-group input {
+        height: 49px;
+        font-size: 12px;
+    }
+
+    .submit-btn {
+        height: 51px;
+        font-size: 13px;
+    }
+
+    .bottom-text {
+        font-size: 11px;
+        margin-top: 22px;
+    }
+
+    .toast {
+        top: 15px;
+        right: 15px;
+        left: 15px;
+        max-width: none;
+        text-align: center;
+    }
+
+    .login-container::before {
+        width: 220px;
+        height: 220px;
+        top: -100px;
+        right: -100px;
+    }
+
+    .login-container::after {
+        width: 180px;
+        height: 180px;
+        bottom: -90px;
+        left: -80px;
+    }
+}
+
+/* Small mobile devices */
+
+@media (max-width: 360px) {
+
+    .login-container {
+        padding: 20px 12px;
+    }
+
+    .login-card {
+        padding: 28px 18px;
+        border-radius: 19px;
+    }
+
+    .card-icon {
+        width: 68px;
+        height: 68px;
+    }
+
+    .input-group input {
+        height: 46px;
+        padding: 0 12px;
+    }
+
+    .password-box input {
+        padding-right: 58px;
+    }
+
+    .password-box button {
+        right: 10px;
+        font-size: 11px;
+    }
+
+    .submit-btn {
+        height: 48px;
+    }
+
+    .bottom-text {
+        font-size: 10px;
+    }
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+
+@media (max-width: 576px) {
+
+    .toast {
+        top: 85px;
+        right: 15px;
+        min-width: unset;
+        width: calc(100% - 30px);
+        max-width: 350px;
+        padding: 14px 16px;
+        font-size: 12px;
+    }
+
+}
+
+
+
+
+@media (max-width: 768px) {
+    .favorites-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+    }
+
+    .favorites-grid .country-card .country-flag {
+        height: 175px;
+    }
+
+    .favorites-grid .country-card .country-card-content {
+        padding: 17px;
+        gap: 10px;
+    }
+
+    .favorites-grid .country-card .country-card-content h3 {
+        font-size: 19px;
+    }
+}
+
+@media (max-width: 520px) {
+    .favorites-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .favorites-grid .country-card .country-flag {
+        height: 220px;
+    }
+
+    .favorites-grid .country-card .country-card-content {
+        padding: 20px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .favorite-flag {
+        height: 155px;
+    }
+
+    .favorite-card-content {
+        padding: 15px;
+    }
+
+    .favorite-card-content h3 {
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .favorite-flag {
+        height: 140px;
+    }
+
+    .favorite-card-content {
+        padding: 13px;
+    }
+}

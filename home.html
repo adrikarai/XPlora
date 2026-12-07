@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>XPlora</title>
+
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="stylesheet" href="assets/css/create.css">
+  <link rel="stylesheet" href="assets/css/mediaa.css">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+
+  <header class="header">
+    <div class="navbar">
+
+      <a href="home.html" class="logo">
+        <img class="logo-icon" src="assets/images/logo.png" alt="XPlora">
+        <span>XPlora<span class="dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="home.html" class="nav-link active">Home</a>
+        <a href="explore.html" class="nav-link">Explore</a>
+        <a href="favorites.html" class="nav-link">Favorites</a>
+        <a href="login.html" class="login-btn">Login <span>↗</span></a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+          <span id="themeIcon">☾</span>
+        </button>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <div class="status-message" id="statusMessage" role="status"></div>
+
+  <main>
+
+    <!-- SECTION 1: HERO -->
+
+    <section class="hero-section">
+      <div class="hero-content">
+
+        <span class="hero-tag">✦ YOUR WORLD, YOUR ADVENTURE</span>
+
+        <h1>Explore The World,<br>
+          <span>Discover The Unknown.</span>
+        </h1>
+
+        <p>Discover beautiful countries, explore different cultures and uncover amazing places around our incredible
+          planet.</p>
+
+        <div class="hero-buttons">
+          <a href="explore.html" class="primary-btn">Explore Countries ↗</a>
+          <a href="#continents" class="secondary-btn">Discover More ↓</a>
+        </div>
+
+        <div class="hero-info">
+          <div><strong id="heroCountries">--</strong><span>Countries</span></div>
+          <div><strong>7</strong><span>Continents</span></div>
+          <div><strong>∞</strong><span>Discoveries</span></div>
+        </div>
+
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="planet">🌍</div>
+        <span class="floating-star star-one">✦</span>
+        <span class="floating-star star-two">✧</span>
+        <span class="floating-star star-three">✦</span>
+        <div class="planet-label">THE WORLD IS WAITING</div>
+      </div>
+    </section>
+
+
+    <!-- SECTION 2: CONTINENTS -->
+    <section class="continent-section" id="continents">
+      <div class="section-heading">
+        <span class="section-tag">EXPLORE THE WORLD</span>
+        <h2>Choose Your <span>Continent</span></h2>
+        <p>Every continent has a different story waiting to be explored.</p>
+      </div>
+
+      <div class="continent-grid" id="continentGrid">
+
+        <div class="continent-card" data-continent="Asia">
+          <span class="continent-icon">🌏</span>
+          <h3>Asia</h3>
+          <p>Discovering countries...</p>
+        </div>
+
+        <div class="continent-card" data-continent="Europe">
+          <span class="continent-icon">🌍</span>
+          <h3>Europe</h3>
+          <p>Discovering countries...</p>
+        </div>
+
+        <div class="continent-card" data-continent="Africa">
+          <span class="continent-icon">🌍</span>
+          <h3>Africa</h3>
+          <p>Discovering countries...</p>
+        </div>
+
+        <div class="continent-card" data-continent="North America">
+          <span class="continent-icon">🌎</span>
+          <h3>North America</h3>
+          <p>Discovering countries...</p>
+        </div>
+
+        <div class="continent-card" data-continent="South America">
+          <span class="continent-icon">🌎</span>
+          <h3>South America</h3>
+          <p>Discovering countries...</p>
+        </div>
+
+        <div class="continent-card" data-continent="Oceania">
+          <span class="continent-icon">🌏</span>
+          <h3>Oceania</h3>
+          <p>Discovering countries...</p>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- SECTION 4: WORLD STATISTICS -->
+
+    <section class="stats-section" id="stats">
+
+      <div class="section-heading">
+        <span class="section-tag">A WORLD OF NUMBERS</span>
+        <h2>World At A <span>Glance</span></h2>
+        <p>Some fascinating numbers about our beautiful planet.</p>
+      </div>
+
+      <div class="stats-grid">
+
+        <div class="stat-card">
+          <span class="stat-icon">🌐</span>
+          <h3 id="totalCountries">--</h3>
+          <p>Countries Worldwide</p>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">🌎</span>
+          <h3 id="totalContinents">--</h3>
+          <p>Continents</p>
+        </div>
+
+
+        <div class="stat-card">
+          <span class="stat-icon">📍</span>
+          <h3 id="totalArea">--</h3>
+          <p>Total Land Area</p>
+        </div>
+
+      </div>
+
+      <p class="api-note" id="apiStatus">Loading world statistics...</p>
+      <button id="retryApi" class="retry-btn" style="display:none;">↻ Try Again</button>
+
+    </section>
+
+    <!-- SECTION 5: WHY XPLORA -->
+
+    <section class="why-section">
+
+      <div class="section-heading">
+        <span class="section-tag">THE XPLORA EXPERIENCE</span>
+        <h2>Why Explore With <span>XPlora?</span></h2>
+        <p>Your gateway to discovering everything about our world.</p>
+      </div>
+
+      <div class="why-grid">
+
+        <div class="why-card">
+          <div class="why-icon">🌍</div>
+          <h3>Discover Every Country</h3>
+          <p>Explore countries from every corner of the world and learn about their unique identities.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">📚</div>
+          <h3>Knowledge At Your Fingertips</h3>
+          <p>Discover capitals, populations, currencies, languages and interesting country information.</p>
+        </div>
+
+        <div class="why-card">
+          <div class="why-icon">❤️</div>
+          <h3>Save Your Favorites</h3>
+          <p>Build your own collection of favorite countries and revisit them whenever you want.</p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECTION 6: CTA -->
+
+    <section class="cta-section">
+      <div class="cta-content">
+        <span>✦ THE WORLD IS YOURS TO DISCOVER</span>
+        <h2>Your Next Adventure<br>Starts <span>Here.</span></h2>
+        <p>Don't just imagine the world. Explore it, one country at a time.</p>
+        <a href="explore.html" class="cta-btn">Start Exploring ↗</a>
+      </div>
+      <div class="cta-decoration">✧</div>
+    </section>
+
+  </main>
+
+  <!-- SECTION 7: FOOTER -->
+
+  <footer class="footer">
+
+    <div class="footer-content">
+
+      <div class="footer-about">
+        <a href="home.html" class="footer-logo">
+          
+          XPlora<span>.</span></a>
+        <p>Explore the world, discover new cultures and make every discovery meaningful.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="login.html">Login</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Discover</h3>
+        <a href="#continents">Continents</a>
+        <a href="explore.html">All Countries</a>
+        <a href="#stats">World Statistics</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Our Vision</h3>
+        <p>Making world exploration simple, beautiful and accessible.</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 XPlora. Made with ✦ for explorers.</p>
+      <a href="home.html">Back to Top ↑</a>
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>

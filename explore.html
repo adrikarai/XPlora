@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title> XPlora </title>
+  <link rel="icon" href="assets/images/logo.png">
+  <link rel="stylesheet" href="assets/css/create.css">
+  <link rel="stylesheet" href="assets/css/mediaa.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="navbar">
+
+      <a href="home.html" class="logo">
+        <img class="logo-icon" src="assets/images/logo.png" alt="XPlora">
+        <span>XPlora<span class="dot">.</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="home.html" class="nav-link">Home</a>
+        <a href="explore.html" class="nav-link active">Explore</a>
+        <a href="favorites.html" class="nav-link">Favorites</a>
+        <a href="login.html" class="login-btn">Login <span>↗</span></a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+          <span id="themeIcon">☾</span>
+        </button>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <div class="status-message" id="statusMessage" role="status"></div>
+
+  <main>
+
+    <!-- HERO + MAIN SEARCH -->
+    <section class="explore-hero">
+      <div class="explore-hero-content">
+        <span class="section-tag">YOUR WORLD, YOUR JOURNEY</span>
+        <h1>Explore the <span>Unexplored.</span></h1>
+        <p>Discover countries, explore beautiful places and learn something new about our world.</p>
+
+        <div class="main-search">
+          <span class="search-icon">⌕</span>
+          <input type="search" id="mainSearch" placeholder="Search any continent or country...">
+          <button id="mainSearchBtn">Search</button>
+        </div>
+
+        <div class="hero-search-hint">
+          <span>✦</span> 250+ countries and territories to discover
+        </div>
+      </div>
+
+      <div class="hero-orbit orbit-one"></div>
+      <div class="hero-orbit orbit-two"></div>
+      <div class="hero-glow"></div>
+    </section>
+
+    <!-- FILTER BAR -->
+    <section class="explore-filter container">
+      <div class="filter-heading">
+        <span class="filter-icon">☷</span>
+        <div>
+          <h3>Explore Filters</h3>
+          <p>Customize your discovery</p>
+        </div>
+      </div>
+
+      <div class="filter-controls">
+        <select id="regionFilter">
+          <option value="all">All Continents</option>
+          <option value="Asia">Asia</option>
+          <option value="Europe">Europe</option>
+          <option value="Africa">Africa</option>
+          <option value="North America">North America</option>
+          <option value="South America">South America</option>
+          <option value="Oceania">Oceania</option>
+        </select>
+
+        <select id="sortFilter">
+          <option value="name">Sort: Name</option>
+          <option value="population">Sort: Population</option>
+          <option value="area">Sort: Area</option>
+        </select>
+
+        <button id="resetFilters" class="reset-btn">↻ Reset</button>
+      </div>
+    </section>
+
+    <!-- CONTINENTS -->
+    <section class="explore-section container" id="continentsSection">
+
+      <div class="explore-section-heading">
+        <div>
+          <span class="section-tag">START YOUR JOURNEY</span>
+          <h2>Explore by <span>Continent</span></h2>
+          <p>Choose a continent to discover its countries.</p>
+        </div>
+        <span class="result-count" id="continentCount">6 Continents</span>
+      </div>
+
+      <div class="continent-grid explore-continent-grid" id="exploreContinentGrid">
+
+        <button class="explore-continent-card" data-continent="Asia">
+          <span class="continent-emoji">🌏</span>
+          <span class="continent-card-info">
+            <strong>Asia</strong>
+            <small>Explore the largest continent</small>
+          </span>
+          <span class="card-arrow">↗</span>
+        </button>
+
+        <button class="explore-continent-card" data-continent="Europe">
+          <span class="continent-emoji">🏰</span>
+          <span class="continent-card-info">
+            <strong>Europe</strong>
+            <small>Discover history and culture</small>
+          </span>
+          <span class="card-arrow">↗</span>
+        </button>
+
+        <button class="explore-continent-card" data-continent="Africa">
+          <span class="continent-emoji">🌍</span>
+          <span class="continent-card-info">
+            <strong>Africa</strong>
+            <small>Explore nature and wildlife</small>
+          </span>
+          <span class="card-arrow">↗</span>
+        </button>
+
+        <button class="explore-continent-card" data-continent="North America">
+          <span class="continent-emoji">🌎</span>
+          <span class="continent-card-info">
+            <strong>North America</strong>
+            <small>Discover diverse landscapes</small>
+          </span>
+          <span class="card-arrow">↗</span>
+        </button>
+
+        <button class="explore-continent-card" data-continent="South America">
+          <span class="continent-emoji">🗿</span>
+          <span class="continent-card-info">
+            <strong>South America</strong>
+            <small>Explore vibrant destinations</small>
+          </span>
+          <span class="card-arrow">↗</span>
+        </button>
+
+        <button class="explore-continent-card" data-continent="Oceania">
+          <span class="continent-emoji">🏝️</span>
+          <span class="continent-card-info">
+            <strong>Oceania</strong>
+            <small>Discover islands and oceans</small>
+          </span>
+          <span class="card-arrow">↗</span>
+        </button>
+
+      </div>
+    </section>
+
+    <!-- COUNTRIES -->
+    <section class="explore-section container hidden-section" id="countriesSection">
+
+      <div class="explore-section-heading">
+        <div>
+          <span class="section-tag">DISCOVER DESTINATIONS</span>
+          <h2>Countries in <span id="selectedContinentName">Asia</span></h2>
+          <p>Select a country to explore its details and states.</p>
+        </div>
+        <button class="back-btn" id="backToContinents">← Continents</button>
+      </div>
+
+      <div class="section-toolbar">
+        <div class="section-search">
+          <span>⌕</span>
+          <input type="search" id="countrySearch" placeholder="Search countries...">
+        </div>
+        <span class="result-count" id="countryCount">0 Countries</span>
+      </div>
+
+      <div class="country-grid" id="countryGrid">
+        <p class="loading-text">Loading countries...</p>
+      </div>
+    </section>
+
+    <!-- STATES -->
+    <section class="explore-section container hidden-section" id="statesSection">
+
+      <div class="explore-section-heading">
+        <div>
+          <span class="section-tag">GO A LITTLE DEEPER</span>
+          <h2>Explore <span id="selectedCountryName">States</span></h2>
+          <p>Discover the states and regions of this country.</p>
+        </div>
+        <button class="back-btn" id="backToCountries">← Countries</button>
+      </div>
+
+      <div class="section-toolbar">
+        <div class="section-search">
+          <span>⌕</span>
+          <input type="search" id="stateSearch" placeholder="Search states or regions...">
+        </div>
+        <span class="result-count" id="stateCount">0 States</span>
+      </div>
+
+      <div class="state-grid" id="stateGrid">
+        <p class="loading-text">Select a country to view states.</p>
+      </div>
+
+      <!-- STATE DETAIL / CITIES -->
+      <div class="state-detail-panel hidden-section" id="stateDetailPanel">
+
+        <div class="state-detail-heading">
+          <div>
+            <span class="section-tag">STATE EXPLORER</span>
+            <h3 id="stateDetailName">State Details</h3>
+            <p id="stateCountryName"></p>
+          </div>
+
+          <button id="closeStateDetail" class="close-btn" aria-label="Close state details">×</button>
+        </div>
+
+        <h4>Available Cities</h4>
+        <div class="city-list" id="cityList"></div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- COUNTRY DETAIL MODAL -->
+  <div class="detail-overlay" id="countryModal">
+
+    <div class="country-modal">
+
+      <button class="modal-close" id="closeCountryModal" aria-label="Close">×</button>
+
+      <div class="modal-cover" id="modalCover">
+        <img id="modalFlag" src="" alt="Country Flag">
+      </div>
+
+      <div class="modal-content">
+
+        <div class="modal-country-heading">
+          <div>
+            <span class="section-tag">COUNTRY PROFILE</span>
+            <h2 id="modalCountryName">Country Name</h2>
+            <p id="modalOfficialName"></p>
+          </div>
+
+          <button class="modal-fav-btn" id="modalFavoriteBtn" aria-label="Add to favorites">♡</button>
+        </div>
+
+        <div class="modal-info-grid">
+
+          <div class="modal-info-card">
+            <span>🏛️</span>
+            <small>Capital</small>
+            <strong id="modalCapital">—</strong>
+          </div>
+
+          <div class="modal-info-card">
+            <span>📐</span>
+            <small>Area</small>
+            <strong id="modalArea">—</strong>
+          </div>
+
+          <div class="modal-info-card">
+            <span>🌍</span>
+            <small>Region</small>
+            <strong id="modalRegion">—</strong>
+          </div>
+
+        </div>
+
+        <div class="modal-extra-info">
+
+          <div>
+            <h4>💰 Currency</h4>
+            <p id="modalCurrency">—</p>
+          </div>
+
+          <div>
+            <h4>🗣️ Languages</h4>
+            <p id="modalLanguages">—</p>
+          </div>
+
+          <div>
+            <h4>🧭 Subregion</h4>
+            <p id="modalSubregion">—</p>
+          </div>
+
+          <div>
+            <h4>🌐 Neighbouring Countries</h4>
+            <p id="modalBorders">—</p>
+          </div>
+
+        </div>
+
+        <a href="#" target="_blank" rel="noopener" id="modalMapLink" class="map-link">
+          View on Google Maps ↗
+        </a>
+
+        <button class="modal-states-btn" id="viewStatesBtn">
+          Explore States & Regions →
+        </button>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="xplora-toast" id="xploraToast"></div>
+   <footer class="footer">
+
+    <div class="footer-content">
+
+      <div class="footer-about">
+        <a href="home.html" class="footer-logo">
+          
+          XPlora<span>.</span></a>
+        <p>Explore the world, discover new cultures and make every discovery meaningful.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="login.html">Login</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Discover</h3>
+        <a href="#continents">Continents</a>
+        <a href="explore.html">All Countries</a>
+        <a href="#stats">World Statistics</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Our Vision</h3>
+        <p>Making world exploration simple, beautiful and accessible.</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 XPlora. Made with ✦ for explorers.</p>
+      <a href="home.html">Back to Top ↑</a>
+    </div>
+
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

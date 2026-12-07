@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> XPlora </title>
+    <link rel="icon" href="assets/images/logo.png">
+    <link rel="stylesheet" href="assets/css/create.css">
+    <link rel="stylesheet" href="assets/css/mediaa.css">
+</head>
+<body>
+    
+<header class="header">
+  <div class="navbar">
+
+    <a href="home.html" class="logo">
+       <img class="logo-icon" src="assets/images/logo.png" alt="XPlora">
+      <span>XPlora<span class="dot">.</span></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="home.html" class="nav-link">Home</a>
+      <a href="explore.html" class="nav-link">Explore</a>
+      <a href="favorites.html" class="nav-link active">Favorites</a>
+      <a href="login.html " class="login-btn">Login <span>↗</span></a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-btn" id="themeToggle" aria-label="Toggle theme">
+        <span id="themeIcon">☾</span>
+      </button>
+
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+  </div>
+</header>
+
+<div class="status-message" id="statusMessage" role="status"></div>
+
+
+  
+
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="fav-hero">
+            <div class="fav-hero-content">
+
+                <span class="fav-tag">✦ YOUR PERSONAL COLLECTION</span>
+
+                <h1>
+                    Your World,<br>
+                    <span>One Favorite at a Time.</span>
+                </h1>
+
+                <p>
+                    Every destination has a story.
+                    Keep the places you love close and
+                    explore them whenever you want.
+                </p>
+
+                <a href="explore.html" class="explore-btn">
+                    Discover More Places →
+                </a>
+
+            </div>
+
+            <div class="fav-hero-art">
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="globe">🌍</div>
+
+                <span class="floating-star star-one">✦</span>
+                <span class="floating-star star-two">✧</span>
+                <span class="floating-star star-three">✦</span>
+            </div>
+        </section>
+
+        <!-- FAVORITES SECTION -->
+        <section class="fav-section">
+
+            <div class="fav-section-heading">
+
+                <div>
+                    <span class="fav-tag">YOUR COLLECTION</span>
+                    <h2>Saved Destinations <span>♡</span></h2>
+                    <p>Your most-loved places in one collection.</p>
+                </div>
+
+                <div class="fav-count-box">
+                    <span id="favoriteCount">0</span>
+                    <small>Saved Places</small>
+                </div>
+
+            </div>
+
+            <!-- SEARCH AND CLEAR -->
+            <div class="fav-toolbar">
+
+                <div class="fav-search">
+                    <span>⌕</span>
+
+                    <input
+                        type="text"
+                        id="favoriteSearch"
+                        placeholder="Search your favorite countries..."
+                    >
+                </div>
+
+                <button id="clearFavorites" class="clear-favorites-btn">
+                    Clear All
+                </button>
+
+            </div>
+
+            <!-- COUNTRY GRID -->
+            <div class="favorites-grid" id="favoritesGrid"></div>
+
+            <!-- EMPTY STATE -->
+            <div class="empty-favorites" id="emptyFavorites">
+
+                <div class="empty-icon">♡</div>
+
+                <h2>Your collection is waiting!</h2>
+
+                <p>
+                    You haven't saved any destinations yet.
+                    Start exploring and add your favorite countries here.
+                </p>
+
+                <a href="explore.html" class="explore-btn">
+                    Explore Countries →
+                </a>
+
+            </div>
+
+            <p class="no-search-results" id="noSearchResults">
+                No matching countries found.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- COUNTRY DETAIL MODAL -->
+    <div class="detail-overlay" id="countryModal">
+
+        <div class="country-modal">
+
+            <button class="modal-close" id="closeCountryModal" aria-label="Close">
+                ×
+            </button>
+
+            <div class="modal-cover" id="modalCover"></div>
+
+            <div class="modal-content">
+
+                <div class="modal-country-heading">
+
+                    <div>
+                        <span class="fav-tag">COUNTRY PROFILE</span>
+
+                        <h2 id="modalCountryName">Country Name</h2>
+
+                        <p id="modalOfficialName"></p>
+                    </div>
+
+                    <button class="modal-fav-btn" id="modalFavoriteBtn" aria-label="Toggle favorite">
+                        ♡
+                    </button>
+
+                </div>
+
+                <!-- COUNTRY INFORMATION -->
+                <div class="modal-info-grid">
+
+                    <div class="modal-info-card">
+                        <span>🏛️</span>
+                        <small>Capital</small>
+                        <strong id="modalCapital">—</strong>
+                    </div>
+
+                    <div class="modal-info-card">
+                        <span>📐</span>
+                        <small>Area</small>
+                        <strong id="modalArea">—</strong>
+                    </div>
+
+                    <div class="modal-info-card">
+                        <span>🌍</span>
+                        <small>Region</small>
+                        <strong id="modalRegion">—</strong>
+                    </div>
+
+                </div>
+
+                <!-- EXTRA INFORMATION -->
+                <div class="modal-extra-info">
+
+                    <div>
+                        <h4>💰 Currency</h4>
+                        <p id="modalCurrency">—</p>
+                    </div>
+
+                    <div>
+                        <h4>🗣️ Languages</h4>
+                        <p id="modalLanguages">—</p>
+                    </div>
+
+                    <div>
+                        <h4>🧭 Subregion</h4>
+                        <p id="modalSubregion">—</p>
+                    </div>
+
+                    <div>
+                        <h4>🌐 Neighbouring Countries</h4>
+                        <p id="modalBorders">—</p>
+                    </div>
+
+                </div>
+
+                <a
+                    href="#"
+                    target="_blank"
+                    rel="noopener"
+                    id="modalMapLink"
+                    class="map-link"
+                >
+                    View on Google Maps ↗
+                </a>
+
+                <!-- VIEW STATES BUTTON -->
+                <div class="favorite-states-area">
+
+                    <button type="button" id="viewStatesBtn" class="view-states-btn">
+                        Explore States & Regions ↓
+                    </button>
+
+                    <div id="favoriteStatesPanel" class="favorite-states-panel">
+
+                        <div class="states-heading">
+                            <h3 id="favoriteStatesTitle">States & Regions</h3>
+                            <span id="favoriteStateCount">0 States</span>
+                        </div>
+
+                        <div id="favoriteStatesGrid" class="favorite-states-grid">
+                            <p class="loading-text">
+                                Click Explore States to load information.
+                            </p>
+                        </div>
+
+                        <!-- CITIES -->
+                        <div id="favoriteCitiesPanel" class="favorite-cities-panel">
+
+                            <div class="cities-heading">
+                                <h3 id="favoriteStateName">Cities</h3>
+                                <span id="favoriteCityCountry"></span>
+                            </div>
+
+                            <div id="favoriteCityList" class="favorite-city-list">
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+     <footer class="footer">
+
+    <div class="footer-content">
+
+      <div class="footer-about">
+        <a href="home.html" class="footer-logo">
+          
+          XPlora<span>.</span></a>
+        <p>Explore the world, discover new cultures and make every discovery meaningful.</p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Quick Links</h3>
+        <a href="home.html">Home</a>
+        <a href="explore.html">Explore</a>
+        <a href="favorites.html">Favorites</a>
+        <a href="login.html">Login</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Discover</h3>
+        <a href="#continents">Continents</a>
+        <a href="explore.html">All Countries</a>
+        <a href="#stats">World Statistics</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Our Vision</h3>
+        <p>Making world exploration simple, beautiful and accessible.</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 XPlora. Made with ✦ for explorers.</p>
+      <a href="home.html">Back to Top ↑</a>
+    </div>
+
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
