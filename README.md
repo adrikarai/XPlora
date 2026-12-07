@@ -72,7 +72,7 @@ Countries API: https://raw.githubusercontent.com/mledoze/countries/master/countr
 
 
 
-Coming Soon – Vercel Deployment.
+Visit XPlora: https://x-plora-sigma.vercel.app
 
 
 
