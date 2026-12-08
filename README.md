@@ -2,7 +2,7 @@
 
 
 
-XPlora is a responsive country exploration website that helps users discover countries around the world with useful information through a simple and interactive interface.
+XPlora is a responsive country exploration website that allows users to discover countries around the world through an interactive and user-friendly interface.
 
 
 
@@ -18,11 +18,13 @@ XPlora is a responsive country exploration website that helps users discover cou
 
 \- View country information.
 
-\- Add and remove favourite countries.
+\- Add and remove countries from Favorites.
 
 \- Login page interface.
 
-\- Responsive user interface.
+\- Responsive design for different screen sizes.
+
+\- Dynamic country data using REST API.
 
 
 
@@ -44,7 +46,11 @@ XPlora is a responsive country exploration website that helps users discover cou
 
 
 
-Countries API: https://raw.githubusercontent.com/mledoze/countries/master/countries.json
+\*\*Countries API:\*\*
+
+
+
+https://raw.githubusercontent.com/mledoze/countries/master/countries.json
 
 
 
@@ -52,19 +58,55 @@ Countries API: https://raw.githubusercontent.com/mledoze/countries/master/countr
 
 
 
-\- home.html
+```text
 
-\- explore.html
+XPlora/
 
-\- favorites.html
+│
 
-\- login.html
+├── index.html
 
-\- script.js
+├── home.html
 
-\- assets/css/
+├── explore.html
 
-\- assets/images/
+├── favorites.html
+
+├── login.html
+
+├── script.js
+
+├── README.md
+
+│
+
+├── assets/
+
+│   ├── css/
+
+│   │   ├── create.css
+
+│   │   └── mediaa.css
+
+│   │
+
+│   └── images/
+
+│       └── logo.png
+
+│
+
+└── screenshots/
+
+&#x20;   ├── home.png
+
+&#x20;   ├── explore.png
+
+&#x20;   ├── favorites.png
+
+&#x20;   └── login.png
+
+```
 
 
 
@@ -72,7 +114,11 @@ Countries API: https://raw.githubusercontent.com/mledoze/countries/master/countr
 
 
 
-Visit XPlora: https://x-plora-sigma.vercel.app
+Explore the live website:
+
+
+
+https://x-plora-sigma.vercel.app
 
 
 
@@ -80,7 +126,51 @@ Visit XPlora: https://x-plora-sigma.vercel.app
 
 
 
-Screenshots will be added soon.
+\### Home Page
+
+!\[XPlora Home](screenshots/home.png)
+
+
+
+\### Explore Page
+
+!\[XPlora Explore](screenshots/explore.png)
+
+
+
+\### Favorites Page
+
+!\[XPlora Favorites](screenshots/favorites.png)
+
+
+
+\### Login Page
+
+!\[XPlora Login](screenshots/login.png)
+
+
+
+\## 💻 Run Locally
+
+
+
+1\. Clone this repository:
+
+
+
+&#x20;  ```bash
+
+&#x20;  git clone https://github.com/adrikarai/XPlora.git
+
+&#x20;  ```
+
+
+
+2\. Open the project folder.
+
+
+
+3\. Open `index.html` in your browser.
 
 
 
@@ -89,4 +179,8 @@ Screenshots will be added soon.
 
 
 Developed as part of a Full Stack Development project.
+
+
+
+\*\*Project Name:\*\* XPlora
 
