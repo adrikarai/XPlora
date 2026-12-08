@@ -41,16 +41,19 @@ XPlora is a responsive country exploration website that allows users to discover
 \- REST API
 
 
+## 🌐 APIs Used
 
-\## 🌐 API Used
+### 1. Countries API
+- [Countries API](https://raw.githubusercontent.com/mledoze/countries/master/countries.json)
+- Fetches country information such as names, flags, population and regions.
 
+### 2. States API
+- [States API](https://countriesnow.space/api/v0.1/countries/states)
+- Retrieves state information based on the selected country.
 
-
-\*\*Countries API:\*\*
-
-
-
-https://raw.githubusercontent.com/mledoze/countries/master/countries.json
+### 3. Cities API
+- [Cities API](https://countriesnow.space/api/v0.1/countries/state/cities)
+- Retrieves city information based on the selected state.
 
 
 
