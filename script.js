@@ -1402,7 +1402,5 @@ if (explorePage) {
             loginToast("Something went wrong. Please try again!", "error");
         }
     });
-
-
-})();
+    })();
 });
